@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodWagon Food Delivery Website</title>
+    <link rel="stylesheet" href="output.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body class="font-poppins scroll-smooth">
+    <header>
+        <nav class="px-5 xs:px-12 sm:px-24 py-4 flex items-center justify-between bg-white">
+            <div>
+                <a href=""><img src="img/Logo.png"></a>
+            </div>
+            <div class="">
+                <div class="hidden md:inline-block text-[#424242]"><span class="font-bold">Deliver to:</span><i
+                        class="ri-map-pin-2-fill text-[#FFB30E] text-xl px-1.5"></i>Current
+                    Location<span class="font-bold pl-1.5">Mohammadpur Bus
+                        Stand,Dhaka</span></div>
+                <i class="ri-map-pin-2-fill text-[#FFB30E] text-xl px-1.5 inline-block md:hidden"></i>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="cursor-pointer">
+                    <i class="ri-search-line text-[#FFB30E] text-lg"></i>
+                    <span class="font-bold pl-1 hidden md:inline-block">Search Food</span>
+                </div>
+                <div>
+                    <a class="px-3.5 xs:px-5 py-2 text-[#FFB30E] shadow-sm hover:shadow-[color:#FFB30E] hover:duration-300 rounded-md"
+                        href=""><i class="ri-user-fill pr-1 text-lg"></i>Login</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="bg-[#FCCD26] h-auto md:h-[90vh] relative px-5 xs:px-12 sm:px-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center space-y-10 md:space-x-0">
+            <div class="pt-10 md:p-0">
+                <div class="static md:absolute top-1/2 md:-translate-y-1/2 space-y-5">
+                    <h1
+                        class="text-3xl xs:text-4xl sm:text-5xl md:text-6xl text-center xs:text-left text-white font-bold">
+                        Are you starving?</h1>
+                    <p class="text-[#504F4F] text-lg text-center xs:text-left">Within a few clicks, find meals that are
+                        accessible near you</p>
+                    <div class="bg-white rounded-xl px-5 py-2">
+                        <div class="flex items-center gap-2 py-3">
+                            <span
+                                class="flex items-center gap-3 px-4 py-1.5 bg-white hover:bg-[#FEF1E9] text-[#757575] hover:text-[#F17228] rounded-lg duration-500">
+                                <i class="ri-motorbike-fill text-lg"></i>
+                                <p class="text-lg font-semibold">Delivery</p>
+                            </span>
+                            <span
+                                class="flex items-center gap-3 px-4 py-1.5 bg-white hover:bg-[#FEF1E9] text-[#757575] hover:text-[#F17228] rounded-lg duration-500">
+                                <i class="ri-shopping-bag-fill text-lg"></i>
+                                <p class="text-lg font-semibold">Pickup</p>
+                            </span>
+                        </div>
+                        <hr>
+                        <div class="flex items-center gap-3 py-4">
+                            <div class="bg-[#FEF1E9] w-auto sm:w-[345px] px-3 py-1 rounded-lg">
+                                <i class="ri-map-pin-fill text-xl text-[#FF7474] pr-1"></i>
+                                <input class="w-[150px] xs:w-[250px] md:w-[290px] outline-none" type="email"
+                                    placeholder="Enter Your Address">
+                            </div>
+                            <button
+                                class="px-3 md:px-5 py-2 bg-[#F96326] rounded-xl text-[12px] xs:text-base sm:text-lg font-bold text-white cursor-pointer"
+                                type="button"><i class="ri-search-line pr-2"></i>Find
+                                Food</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <img class="static md:absolute bottom-0 right-23" src="img/Image Base.png">
+            </div>
+        </div>
+    </section>
+    <section class="px-7 xs:px-12 sm:px-24 py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 items-center gap-5">
+            <div>
+                <div class="rounded-lg relative">
+                    <img class="w-full rounded-lg" src="img/Image.png">
+                    <div
+                        class="bg-[#FFB30E] absolute bottom-0 left-0 flex items-start px-3 py-1.5 rounded-bl-lg rounded-tr-2xl">
+                        <h3 class="text-5xl font-bold text-white pr-1.5">15</h3>
+                        <span class="leading-3">
+                            <div class="text-white text-xl">%</div>
+                            <div class="text-white">off</div>
+                        </span>
+                    </div>
+                </div>
+                <div class="pt-6 space-y-3">
+                    <h5 class="text-[#424242] text-lg font-bold">Greys Vage</h5>
+                    <span class="px-4 py-1.5 bg-[#FCE3D4] rounded-lg">
+                        <span class="text-[#F17228] text-lg font-bold">6 Days Remaining</span>
+                    </span>
+                </div>
+            </div>
+            <div>
+                <div class="rounded-lg relative">
+                    <img class="w-full rounded-lg" src="img/Image (1).png">
+                    <div
+                        class="bg-[#FFB30E] absolute bottom-0 left-0 flex items-start px-3 py-1.5 rounded-bl-lg rounded-tr-2xl">
+                        <h3 class="text-5xl font-bold text-white pr-1.5">10</h3>
+                        <span class="leading-3">
+                            <div class="text-white text-xl">%</div>
+                            <div class="text-white">off</div>
+                        </span>
+                    </div>
+                </div>
+                <div class="pt-6 space-y-3">
+                    <h5 class="text-[#424242] text-lg font-bold">Greys Vage</h5>
+                    <span class="px-4 py-1.5 bg-[#FCE3D4] rounded-lg">
+                        <span class="text-[#F17228] text-lg font-bold">6 Days Remaining</span>
+                    </span>
+                </div>
+            </div>
+            <div>
+                <div class="rounded-lg relative">
+                    <img class="w-full rounded-lg" src="img/Image (2).png">
+                    <div
+                        class="bg-[#FFB30E] absolute bottom-0 left-0 flex items-start px-3 py-1.5 rounded-bl-lg rounded-tr-2xl">
+                        <h3 class="text-5xl font-bold text-white pr-1.5">25</h3>
+                        <span class="leading-3">
+                            <div class="text-white text-xl">%</div>
+                            <div class="text-white">off</div>
+                        </span>
+                    </div>
+                </div>
+                <div class="pt-6 space-y-3">
+                    <h5 class="text-[#424242] text-lg font-bold">Greys Vage</h5>
+                    <span class="px-4 py-1.5 bg-[#FCE3D4] rounded-lg">
+                        <span class="text-[#F17228] text-lg font-bold">7 Days Remaining</span>
+                    </span>
+                </div>
+            </div>
+            <div>
+                <div class="rounded-lg relative">
+                    <img class="w-full rounded-lg" src="img/Image (3).png">
+                    <div
+                        class="bg-[#FFB30E] absolute bottom-0 left-0 flex items-start px-3 py-1.5 rounded-bl-lg rounded-tr-2xl">
+                        <h3 class="text-5xl font-bold text-white pr-1.5">20</h3>
+                        <span class="leading-3">
+                            <div class="text-white text-xl">%</div>
+                            <div class="text-white">off</div>
+                        </span>
+                    </div>
+                </div>
+                <div class="pt-6 space-y-3">
+                    <h5 class="text-[#424242] text-lg font-bold">Greys Vage</h5>
+                    <span class="px-4 py-1.5 bg-[#FCE3D4] rounded-lg">
+                        <span class="text-[#F17228] text-lg font-bold">8 Days Remaining</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="px-7 xs:px-12 sm:px-24 py-16 bg-linear-to-t from-[#FFFEFB] to-[#FFFAF0]">
+        <div class="py-8">
+            <h2 class="text-[#F17228] text-3xl xs:text-4xl font-bold text-center">How does it work</h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 xs:gap-5 items-center">
+            <div>
+                <div>
+                    <img class="max-w-auto mx-auto" src="img/Icons.png">
+                </div>
+                <div class="text-center space-y-2.5">
+                    <h6 class="text-lg xs:text-xl font-bold text-[#434343]">Select location</h6>
+                    <p class="text-[#9E9E9E]">Choose the location where your food will be delivered.</p>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="max-w-auto mx-auto" src="img/Icons (1).png">
+                </div>
+                <div class="text-center space-y-2.5">
+                    <h6 class="text-lg xs:text-xl font-bold text-[#434343]">Choose order</h6>
+                    <p class="text-[#9E9E9E]">Check over hundreds of menus to pick your favorite food.</p>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="max-w-auto mx-auto" src="img/Icons (2).png">
+                </div>
+                <div class="text-center space-y-2.5">
+                    <h6 class="text-lg xs:text-xl font-bold text-[#434343]">Pay advanced</h6>
+                    <p class="text-[#9E9E9E]">It's quick, safe, and simple. Select several methods of payment.</p>
+                </div>
+            </div>
+            <div>
+                <div>
+                    <img class="max-w-auto mx-auto" src="img/Icons (3).png">
+                </div>
+                <div class="text-center space-y-2.5">
+                    <h6 class="text-lg xs:text-xl font-bold text-[#434343]">Enjoy meals</h6>
+                    <p class="text-[#9E9E9E]">Food is made and delivered directly to your home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="px-18 xs:px-24 py-14">
+        <div class="py-10">
+            <h2 class="text-[#212121] text-2xl xs:text-4xl font-bold text-center">Popular items</h2>
+        </div>
+        <div class="relative">
+            <div class="absolute -left-13 top-1/2 -translate-y-1/2 z-1">
+                <i class="ri-arrow-left-s-line text-4xl bg-[#EEAF1D] text-white cursor-pointer rounded-full"></i>
+            </div>
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336.png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Cheese Burger</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Burger Arena</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$3.88</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (1).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Toffe's Cake</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Top Sticks</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$4.00</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (2).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Dancake</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Cake World</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$1.99</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (3).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Crispy Sandwitch</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Fastfood Dine</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$3.00</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (4).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Thai Soup</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Foody man</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$2.79</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336.png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Cheese Burger</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Burger Arena</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$3.88</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (1).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Toffe's Cake</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Top Sticks</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$4.00</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (2).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Dancake</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Cake World</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$1.99</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (3).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Crispy Sandwitch</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Fastfood Dine</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$3.00</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <div>
+                                <img class="w-full rounded-xl" src="img/Rectangle 336 (4).png">
+                            </div>
+                            <div class="space-y-1 pt-3.5">
+                                <h5 class="text-[#424242] text-lg font-bold">Thai Soup</h5>
+                                <div>
+                                    <i class="ri-map-pin-fill text-[#FFB30E] text-lg"></i>
+                                    <span class="text-[#FFB30E]">Foody man</span>
+                                </div>
+                                <h6 class="text-[#212121] text-lg font-semibold">$2.79</h6>
+                                <div class="w-full">
+                                    <button
+                                        class="w-full py-4 bg-[#F17228] rounded-lg text-[#FEF6F2] font-bold cursor-pointer"
+                                        type="button">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute -right-13 top-1/2 -translate-y-1/2 z-1">
+                <i class="ri-arrow-right-s-line text-4xl bg-[#EEAF1D] text-white cursor-pointer rounded-full"></i>
+            </div>
+        </div>
+    </section>
+    <section class="px-5 xs:px-12 sm:px-24 py-14">
+        <div class="py-10">
+            <h2 class="text-[#212121] text-2xl xs:text-4xl font-bold text-center">Featured Restaurants</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5 itmes-center space-y-10">
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image.png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>20% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image.png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Foodworld</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                46
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Opens tomorrow</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (1).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>15% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (1).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Pizzahub</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                40
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Opens tomorrow</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (2).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>10% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (2).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Donuts hut</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                20
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Open Now</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (3).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>15% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (3).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Donuts hut</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                50
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Open Now</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (4).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>10% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (4).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Ruby Tuesday</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                26
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Open Now</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (5).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>25% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (5).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Kuakata Fried Chicken</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                53
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Open Now</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (6).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>10% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (6).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Red Square</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                45
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Open Now</span>
+                </div>
+            </div>
+            <div>
+                <div class="relative">
+                    <img class="w-full rounded-lg" src="img/Card-Image (7).png">
+                    <span class="absolute top-4 left-5 bg-[#F17228] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-price-tag-3-fill"></i>
+                        <span>10% off</span>
+                    </span>
+                    <span class="absolute top-4 left-34 bg-[#FFB30E] rounded-lg px-3 py-1.5 text-white">
+                        <i class="ri-time-fill"></i>
+                        <span>Fast</span>
+                    </span>
+                </div>
+                <div class="pt-5">
+                    <div class="flex items-center gap-4 pb-6">
+                        <img class="w-14" src="img/brand-Image (7).png">
+                        <div>
+                            <h6 class="text-[#424242] font-bold">Taco Bell</h6>
+                            <span class="text-[#FFB30E]">
+                                <i class="ri-star-fill pr-1"></i>
+                                36
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-[#FCE3D4] px-3 py-1.5 text-[#F17228] font-bold rounded-xl">Open Now</span>
+                </div>
+            </div>
+        </div>
+        <div class="pt-5 text-center">
+            <button class="bg-[#FFA214] px-6 py-2 rounded-lg text-white cursor-pointer">View All<i
+                    class="ri-arrow-right-s-line"></i></button>
+        </div>
+    </section>
+    <section class="bg-[#FEFAF1] px-5 xs:px-12 sm:px-24 py-16">
+        <div class="flex items-center justify-between">
+            <div>
+                <h2 class="text-[#212121] text-2xl xs:text-4xl font-bold">Search by Food</h2>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center gap-5">
+                <span class="text-[#EEAF1D] cursor-pointer">View All<i class="ri-arrow-right-s-line"></i></span>
+                <div class="space-x-2">
+                    <i
+                        class="prev ri-arrow-left-s-line text-4xl bg-[#EEAF1D] text-white cursor-pointer rounded-full"></i>
+                    <i
+                        class="next ri-arrow-right-s-line text-4xl bg-[#EEAF1D] text-white cursor-pointer rounded-full"></i>
+                </div>
+            </div>
+        </div>
+        <div class="pt-20">
+            <div class="swiper-search overflow-hidden">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image.png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Pizza</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (1).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Burger</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (2).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Noodles</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (3).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Sub-sandiwch</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (4).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Chowmein</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (5).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Steak</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image.png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Pizza</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (1).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Burger</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (2).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Noodles</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (3).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Sub-sandiwch</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (4).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Chowmein</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div>
+                            <img class="rounded-full" src="img/Slider-Image (5).png">
+                            <div class="pt-3 text-center">
+                                <p class="text-lg font-bold">Steak</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="px-8 xs:px-12 sm:px-24 py-18 bg-[#FEEFCF]">
+        <div class="mx-0 md:mx-10">
+            <div
+                class="grid grid-cols-1 md:grid-cols-3 gap-3 bg-white px-8 py-6 rounded-3xl shadow-2xl shadow-[#FF9B01]">
+                <div class="flex items-center justify-center md:justify-start gap-4">
+                    <div>
+                        <img src="img/Icon.png">
+                    </div>
+                    <div>
+                        <h5 class="text-2xl font-bold text-[#FC5F01] w-30">Daily Discounts</h5>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center gap-4">
+                    <div>
+                        <img src="img/Icon (1).png">
+                    </div>
+                    <div>
+                        <h5 class="text-2xl font-bold text-[#FC5F01] w-30">Live Tracking</h5>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center md:justify-end gap-4">
+                    <div>
+                        <img src="img/Icon (2).png">
+                    </div>
+                    <div>
+                        <h5 class="text-2xl font-bold text-[#FC5F01] w-30">Quick Delivery</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="px-10 xs:px-24 pt-10 bg-[#FF9B01] relative h-[90vh] md:h-[65vh]">
+        <img class="absolute top-0 left-0 right-0 h-80 md:h-auto" src="img/Background.png">
+        <div class="absolute bottom-0 left-0 xs:left-25 sm:left-35 md:left-26 z-1">
+            <img class="w-[450px] md:w-[570px]" src="img/Mobile-Image.png">
+        </div>
+        <div class="absolute right-3 xs:right-0 sm:right-10 top-14 z-1 space-y-3 w-auto xs:w-lg">
+            <h2 class="text-3xl xs:text-5xl font-bold text-[#FF9701]">Install the app</h2>
+            <p class="w-sm text-[#827E7E]">It's never been easier to order food. Look for the
+                finest discounts and
+                you'll be lost in a
+                world of
+                delectable food.</p>
+            <div class="flex items-center gap-2 mx-auto">
+                <img class="w-32 xs:w-45 rounded-lg shadow-md shadow-[#FF9B01]" src="img/Google Play Download.png">
+                <img class="w-32 xs:w-40 rounded-lg shadow-md shadow-[#FF9B01]" src="img/App Store Download Button.png">
+            </div>
+        </div>
+    </section>
+    <section class="px-5 xs:px-12 sm:px-24 py-16">
+        <div class="space-y-16">
+            <div class="flex flex-col md:flex-row items-center shadow-2xl rounded-xl">
+                <div class="p-10 space-y-9 basis-[40%]">
+                    <div class="space-y-5">
+                        <h3 class="text-4xl font-bold text-[#353535]">Best deals <span class="text-[#FFB30E]">Crispy
+                                Sandwiches</span></h3>
+                        <p class="text-[#929292] w-full">Enjoy the large size of sandwiches. Complete
+                            perfect slice of sandwiches.</p>
+                    </div>
+                    <div class="pt-10">
+                        <button
+                            class="bg-[#FF9700] w-full py-3 rounded-lg text-white cursor-pointer uppercase font-semibold"
+                            type="button">Proceed
+                            to order <i class="ri-arrow-right-s-line"></i></button>
+                    </div>
+                </div>
+                <div class="basis-[60%]">
+                    <img class="rounded-b-xl md:rounded-bl-none md:rounded-r-xl" src="img/Image (4).png">
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center shadow-2xl rounded-xl">
+                <div class="basis-[60%]">
+                    <img class="rounded-t-xl md:rounded-tr-none md:rounded-l-xl" src="img/Image (5).png">
+                </div>
+                <div class="p-10 space-y-9 basis-[40%]">
+                    <div class="space-y-5">
+                        <h3 class="text-4xl font-bold text-[#353535]">Celebrate parties
+                            with <span class="text-[#FFB30E]">Fried Chicken</span></h3>
+                        <p class="text-[#929292] w-full">Get the best fried chicken smeared with a lip smacking lemon
+                            chili flavor. Check out
+                            best deals for fried chicken.</p>
+                    </div>
+                    <div class="pt-10">
+                        <button
+                            class="bg-[#FF9700] w-full py-3 rounded-lg text-white cursor-pointer uppercase font-semibold"
+                            type="button">Proceed
+                            to order <i class="ri-arrow-right-s-line"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center shadow-2xl rounded-xl">
+                <div class="p-10 space-y-9 basis-[40%]">
+                    <div class="space-y-5">
+                        <h3 class="text-4xl font-bold text-[#353535]">Wanna eat hot<br>
+                            & spicy <span class="text-[#FFB30E]">Pizza?</span></h3>
+                        <p class="text-[#929292] w-full">Pair up with a friend and enjoy the
+                            hot and crispy pizza pops. Try it
+                            with the best deals.</p>
+                    </div>
+                    <div class="pt-10">
+                        <button
+                            class="bg-[#FF9700] w-full py-3 rounded-lg text-white cursor-pointer uppercase font-semibold"
+                            type="button">Proceed
+                            to order <i class="ri-arrow-right-s-line"></i></button>
+                    </div>
+                </div>
+                <div class="basis-[60%]">
+                    <img class="rounded-b-xl md:rounded-bl-none md:rounded-r-xl" src="img/Image (6).png">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-[url(img/CTA.png)] bg-center bg-cover md:bg-size-[100%_100%] h-[50vh]">
+        <div class="text-center relative top-1/2 -translate-y-1/2 space-y-7">
+            <h2 class="text-2xl xs:text-3xl md:text-4xl font-bold text-white">Are you ready to order with <br>the best
+                deals?</h2>
+            <button
+                class="bg-[#F26029] px-5 xs:px-6 py-2.5 text-white font-semibold uppercase cursor-pointer rounded-lg">Proceed
+                to
+                order<i class="ri-arrow-right-s-line"></i></button>
+        </div>
+    </section>
+    <footer class="px-5 xs:px-12 sm:px-24 py-14 bg-[#212121]">
+        <div class="space-y-5 pb-8 border-b-2 border-[#424242]">
+            <div>
+                <h6 class="text-lg font-bold text-[#F5F5F5]">Our top cities</h6>
+            </div>
+            <div class="grid grid-cols-3 md:flex gap-5 md:gap-0 items-center justify-between">
+                <div class="flex flex-col text-[#F5F5F5] space-y-2">
+                    <a href="">San Francisco</a>
+                    <a href="">Miami</a>
+                    <a href="">San Diego</a>
+                    <a href="">East Bay</a>
+                    <a href="">Long Beach</a>
+                </div>
+                <div class="flex flex-col text-[#F5F5F5] space-y-2">
+                    <a href="">Los Angeles</a>
+                    <a href="">Washington DC</a>
+                    <a href="">Seattle</a>
+                    <a href="">Portland</a>
+                    <a href="">Nashville</a>
+                </div>
+                <div class="flex flex-col text-[#F5F5F5] space-y-2">
+                    <a href="">New York City</a>
+                    <a href="">Orange County</a>
+                    <a href="">Atlanta</a>
+                    <a href="">Charlotte</a>
+                    <a href="">Denver</a>
+                </div>
+                <div class="flex flex-col text-[#F5F5F5] space-y-2">
+                    <a href="">Chicago</a>
+                    <a href="">Phoenix</a>
+                    <a href="">Las Vegas</a>
+                    <a href="">Sacramento</a>
+                    <a href="">Oklahoma City</a>
+                </div>
+                <div class="flex flex-col text-[#F5F5F5] space-y-2">
+                    <a href="">Columbus</a>
+                    <a href="">New Mexico</a>
+                    <a href="">Albuquerque</a>
+                    <a href="">Sacramento</a>
+                    <a href="">New Orleans</a>
+                </div>
+            </div>
+        </div>
+        <div class="py-8 flex flex-col md:flex-row items-start justify-between border-b-2 border-[#424242]">
+            <div class="grid grid-cols-3 justify-between">
+                <div class="space-y-5">
+                    <h6 class="text-lg font-bold text-[#F5F5F5]">Company</h6>
+                    <div class="flex flex-col text-white space-y-2">
+                        <a href="">About us</a>
+                        <a href="">Team</a>
+                        <a href="">Careers</a>
+                        <a href="">Blog</a>
+                    </div>
+                </div>
+                <div class="space-y-5">
+                    <h6 class="text-lg font-bold text-[#F5F5F5]">Contact</h6>
+                    <div class="flex flex-col text-white space-y-2">
+                        <a href="">Help & Support</a>
+                        <a href="">Partner with us</a>
+                        <a href="">Ride with us</a>
+                    </div>
+                </div>
+                <div class="space-y-5">
+                    <h6 class="text-lg font-bold text-[#F5F5F5]">Legal</h6>
+                    <div class="flex flex-col text-white space-y-2">
+                        <a href="">Terms & Conditions</a>
+                        <a href="">Refund & Cancellation</a>
+                        <a href="">Privacy Policy</a>
+                        <a href="">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="space-y-5">
+                <h6 class="text-lg font-bold text-[#808080] uppercase">Follow us</h6>
+                <div class="space-x-2">
+                    <a href=""><i class="ri-instagram-line text-2xl text-[#636363]"></i></a>
+                    <a href=""><i class="ri-facebook-circle-fill text-2xl text-[#636363]"></i></a>
+                    <a href=""><i class="ri-twitter-fill text-2xl text-[#636363]"></i></a>
+                </div>
+                <h6 class="text-lg font-bold text-[#808080]">Receive exclusive offers in your mailbox</h6>
+                <div>
+                    <form class="flex items-center gap-2 xs:gap-5">
+                        <div class="bg-[#424242] px-3 py-1.5 rounded-lg">
+                            <i class="ri-mail-fill text-lg xs:text-xl text-[#ADADAD]"></i>
+                            <input
+                                class="border-none outline-none placeholder:text-[#ADADAD] placeholder:text-lg placeholder:pl-1"
+                                type="email" placeholder="Enter Your email">
+                        </div>
+                        <button class="px-5 py-2 bg-[#FFA401] text-white font-semibold rounded-lg cursor-pointer"
+                            type="button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="pt-4">
+            <div class="text-right">
+                <small class="text-white">Made by <span class="font-semibold">Gazi Imran Hossen</span></small>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
